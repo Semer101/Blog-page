@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Blogz</title>
+</head>
+<body>
+    <header>
+      <h1>Blogz</h1>
+      <div id="userHeaderInfo" style="display:none;">
+        <span id="currentUser"></span>
+        <button id="logoutBtn">Logout</button>
+      </div>
+    </header>
+    <div class="container">
+      <div id="loginContainer">
+        <input type="text" id="username" placeholder="Enter username">
+        <input type="password" id="password" placeholder="Enter password">
+        <label>
+          <input type="checkbox" id="rememberMe"> Remember me
+        </label>
+        <button id="loginBtn">Login</button>
+      </div>
+      <div id="searchContainer" style="display:none;">
+        <input type="text" id="searchInput" placeholder="Search posts...">🔍
+      </div>
+      <form id="postForm">
+        <input type="text" id="title" placeholder="Post title" required>
+        <input type="text" id="imageUrl" placeholder="Image URL" required>
+        <textarea id="content" placeholder="Write your post..." required></textarea>
+        <button id="postBtn">Post</button>
+      </form>
+      <div id="postsContainer"></div>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
